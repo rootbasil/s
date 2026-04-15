@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>for Soso❤️</title>
+    <style>
+        body {
+            background-color: #050505;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+        .flower-container {
+            position: relative;
+            cursor: pointer;
+        }
+        /* تحريك البتلات */
+        .petal {
+            fill: #ff4d6d;
+            transform-origin: center;
+            animation: grow 3s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes grow {
+            0% { transform: scale(0) rotate(0deg); opacity: 0; }
+            100% { transform: scale(1) rotate(var(--rot)); opacity: 1; }
+        }
+        .center {
+            fill: #ffb3c1;
+            animation: pulse 2s infinite ease-in-out;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px #ff4d6d;
+            animation: fadeIn 4s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body onclick="location.reload()">
+    <div class="flower-container">
+        <svg width="300" height="300" viewBox="0 0 200 200">
+            <rect x="98" y="100" width="4" height="80" fill="#2d6a4f" />
+            
+            <path class="petal" style="--rot: 0deg" d="M100,100 Q130,50 100,20 Q70,50 100,100" />
+            <path class="petal" style="--rot: 72deg" d="M100,100 Q130,50 100,20 Q70,50 100,100" />
+            <path class="petal" style="--rot: 144deg" d="M100,100 Q130,50 100,20 Q70,50 100,100" />
+            <path class="petal" style="--rot: 216deg" d="M100,100 Q130,50 100,20 Q70,50 100,100" />
+            <path class="petal" style="--rot: 288deg" d="M100,100 Q130,50 100,20 Q70,50 100,100" />
+            
+            <circle class="center" cx="100" cy="100" r="12" />
+        </svg>
+    </div>
+    <div class="text">الجميع يشتري الورد، أما أنا أبرمجها لك يا كلي ❤️</div>
+</body>
+</html>
